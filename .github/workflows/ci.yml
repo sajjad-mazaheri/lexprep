@@ -36,7 +36,7 @@ jobs:
           python-version: "3.11"
 
       - name: Cache pip packages
-        uses: actions/cache@v4
+        uses: actions/cache@v6
         with:
           path: ~/.cache/pip
           key: pip-lint-${{ hashFiles('pyproject.toml') }}
@@ -77,7 +77,7 @@ jobs:
           python-version: ${{ matrix.python-version }}
 
       - name: Cache pip packages
-        uses: actions/cache@v4
+        uses: actions/cache@v6
         with:
           path: |
             ~/.cache/pip
@@ -107,14 +107,14 @@ jobs:
           python-version: "3.11"
 
       - name: Cache pip packages
-        uses: actions/cache@v4
+        uses: actions/cache@v6
         with:
           path: ~/.cache/pip
           key: pip-web-all-${{ hashFiles('pyproject.toml', 'web/requirements.txt') }}
           restore-keys: pip-web-all-
 
       - name: Cache NLP models
-        uses: actions/cache@v4
+        uses: actions/cache@v6
         with:
           path: |
             ~/stanza_resources
@@ -172,14 +172,14 @@ jobs:
           python-version: "3.11"
 
       - name: Cache pip packages
-        uses: actions/cache@v4
+        uses: actions/cache@v6
         with:
           path: ~/.cache/pip
           key: pip-en-${{ hashFiles('pyproject.toml') }}
           restore-keys: pip-en-
 
       - name: Cache spaCy model
-        uses: actions/cache@v4
+        uses: actions/cache@v6
         with:
           path: ~/.cache/spacy
           key: spacy-en-core-web-sm-v1
@@ -218,14 +218,14 @@ jobs:
           python-version: "3.11"
 
       - name: Cache pip packages
-        uses: actions/cache@v4
+        uses: actions/cache@v6
         with:
           path: ~/.cache/pip
           key: pip-fa-${{ hashFiles('pyproject.toml') }}
           restore-keys: pip-fa-
 
       - name: Cache Stanza Persian model
-        uses: actions/cache@v4
+        uses: actions/cache@v6
         with:
           path: ~/stanza_resources
           key: stanza-fa-v1
@@ -267,14 +267,14 @@ jobs:
           python-version: "3.11"
 
       - name: Cache pip packages
-        uses: actions/cache@v4
+        uses: actions/cache@v6
         with:
           path: ~/.cache/pip
           key: pip-ja-${{ hashFiles('pyproject.toml') }}
           restore-keys: pip-ja-
 
       - name: Cache Stanza Japanese model
-        uses: actions/cache@v4
+        uses: actions/cache@v6
         with:
           path: ~/stanza_resources
           key: stanza-ja-v1
@@ -316,14 +316,14 @@ jobs:
           python-version: "3.11"
 
       - name: Cache pip packages
-        uses: actions/cache@v4
+        uses: actions/cache@v6
         with:
           path: ~/.cache/pip
           key: pip-cli-all-${{ hashFiles('pyproject.toml') }}
           restore-keys: pip-cli-all-
 
       - name: Cache NLP models
-        uses: actions/cache@v4
+        uses: actions/cache@v6
         with:
           path: |
             ~/stanza_resources
@@ -381,14 +381,14 @@ jobs:
           python-version: "3.11"
 
       - name: Cache pip packages
-        uses: actions/cache@v4
+        uses: actions/cache@v6
         with:
           path: ~/.cache/pip
           key: pip-coverage-${{ hashFiles('pyproject.toml', 'web/requirements.txt') }}
           restore-keys: pip-coverage-
 
       - name: Cache NLP models
-        uses: actions/cache@v4
+        uses: actions/cache@v6
         with:
           path: |
             ~/stanza_resources
